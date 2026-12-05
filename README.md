@@ -4,6 +4,8 @@
 
 Plataforma educativa para aprender Inteligencia Artificial y Robótica desde cero. Construida con **Next.js 16 (App Router)**, **React 19**, **TypeScript** y **Tailwind CSS 4**, con un enfoque de *Vibe Coding*.
 
+🌐 **Demo en producción:** https://robolab-academy-roan.vercel.app/
+
 ## ✨ Características
 
 - 5 rutas: `/`, `/explorar`, `/conceptos/[slug]`, `/laboratorio`, `/acerca-de` + 404 personalizada.
